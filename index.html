@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yapılacaklar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <header class="header">
+      <h1>Yapılacaklar</h1>
+      <p class="summary" id="summary" aria-live="polite"></p>
+    </header>
+
+    <form class="add-form" id="add-form" autocomplete="off">
+      <label for="new-task" class="visually-hidden">Yeni görev</label>
+      <input id="new-task" type="text" placeholder="Ne yapman gerekiyor?" maxlength="200">
+      <button type="submit">Ekle</button>
+    </form>
+
+    <div class="filters" role="group" aria-label="Görevleri filtrele">
+      <button type="button" class="filter is-active" data-filter="all">Tümü</button>
+      <button type="button" class="filter" data-filter="active">Yapılacak</button>
+      <button type="button" class="filter" data-filter="done">Tamamlanan</button>
+    </div>
+
+    <ul class="task-list" id="task-list"></ul>
+
+    <p class="empty" id="empty">Henüz görev yok. Yukarıdan bir tane ekle.</p>
+
+    <footer class="footer">
+      <button type="button" class="clear-done" id="clear-done">Tamamlananları temizle</button>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
